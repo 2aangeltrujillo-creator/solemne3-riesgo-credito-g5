@@ -1,0 +1,67 @@
+{
+  "columnas_modelo": [
+    "limit_bal",
+    "age",
+    "pay_0",
+    "pay_2",
+    "pay_3",
+    "pay_4",
+    "pay_5",
+    "pay_6",
+    "bill_amt1",
+    "bill_amt2",
+    "bill_amt3",
+    "bill_amt4",
+    "bill_amt5",
+    "bill_amt6",
+    "pay_amt1",
+    "pay_amt2",
+    "pay_amt3",
+    "pay_amt4",
+    "pay_amt5",
+    "pay_amt6",
+    "uso_cupo",
+    "meses_atraso",
+    "ratio_pago",
+    "sex_2",
+    "education_2",
+    "education_3",
+    "education_4",
+    "marriage_2",
+    "marriage_3"
+  ],
+  "metricas_rf": {
+    "recall": 0.5651,
+    "precision": 0.5056,
+    "f1": 0.5337,
+    "accuracy": 0.7816
+  },
+  "metricas_base": {
+    "recall": 0.6468,
+    "precision": 0.4236,
+    "f1": 0.5119,
+    "accuracy": 0.7272
+  },
+  "matriz_confusion": [
+    [
+      4723,
+      879
+    ],
+    [
+      692,
+      899
+    ]
+  ],
+  "top_importancia": {
+    "pay_0": 0.1586,
+    "meses_atraso": 0.12,
+    "pay_2": 0.0507,
+    "uso_cupo": 0.0476,
+    "limit_bal": 0.042,
+    "bill_amt1": 0.0404,
+    "pay_amt2": 0.0388,
+    "pay_amt1": 0.0378,
+    "pay_3": 0.0356,
+    "bill_amt2": 0.0337
+  }
+}
