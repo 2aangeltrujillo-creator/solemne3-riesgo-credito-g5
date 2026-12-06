@@ -18,8 +18,8 @@ st.markdown(
     <style>
     .block-container {padding-top: 1.5rem; padding-bottom: 2rem;}
     div[data-testid="stMetric"] {
-        background-color: #f8fafc;
-        border: 1px solid #e2e8f0;
+        background-color: rgba(128, 128, 128, 0.12);
+        border: 1px solid rgba(128, 128, 128, 0.28);
         border-radius: 10px;
         padding: 12px 16px;
     }
